@@ -22,3 +22,6 @@ I'm an engineering student interested in systems programming, cybersecurity, net
 - Embedded programming
 - Cybersecurity
 - Machine learning
+
+### Contact
+[Email me](mailto:yourname@example.com)
