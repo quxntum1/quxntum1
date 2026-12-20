@@ -1,16 +1,37 @@
-## Hi there 👋
+Hey, I'm Hrishi Tiwari 
 
-<!--
-**quxntum1/quxntum1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an engineering student interested in systems programming, cybersecurity, networking and open-source development. I enjoy understanding how computers work under the hood and building things from scratch.
 
-Here are some ideas to get you started:
+Technical Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Low-level and systems programming
+
+Linux and operating systems
+
+Cybersecurity and computer networks
+
+Embedded systems
+
+Open-source development
+
+Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python" />
+
+Projects
+
+Unix Shell — A custom shell written in C with command parsing, piping and built-in commands.
+
+HTTP Server — An HTTP server written from scratch in C with a state-machine-based request parser.
+
+Smart Soil Probe — An ongoing ESP32-based project integrating embedded systems and machine learning.
+
+Currently Exploring
+
+Data structures and algorithms
+
+Embedded programming
+
+Cybersecurity
+
+Machine learning
