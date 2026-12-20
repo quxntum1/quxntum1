@@ -1,6 +1,6 @@
 # Hey, I'm Hrishi Tiwari 
 
-I'm an engineering student interested in systems programming, cybersecurity, networking and open-source development. I enjoy understanding how computers work under the hood and building things from scratch.
+I'm an engineering student interested in systems programming, cybersecurity, networking and open-source development. 
 
 ### Technical Interests
 - Low-level and systems programming
