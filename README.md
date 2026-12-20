@@ -24,4 +24,4 @@ I'm an engineering student interested in systems programming, cybersecurity, net
 - Machine learning
 
 ### Contact
-[Email me](mailto:yourname@example.com)
+[Email me](mailto:hrishi0510@gmail.com)
